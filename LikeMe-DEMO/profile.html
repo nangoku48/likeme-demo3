@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <title>LikeMe ダッシュボード</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://xumm.app/assets/cdn/xumm.min.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body class="profile-page">
+  <div class="page-container">
+    <header class="page-header">
+      <a id="backHome" href="home.html" class="back-link">← HOME</a>
+      <div class="header-center-title">LikeMe Dashboard</div>
+      <div class="wallet-info">
+        <span id="connectedAddress">読込み中…</span>
+      </div>
+    </header>
+
+    <main class="profile-main">
+      <div class="feed-column">
+        <article class="feed-card">
+          <header class="feed-header">
+            <div class="feed-avatar">YM</div>
+            <div class="feed-user-info">
+              <div style="font-weight:bold;">@vote_me_user</div>
+              <div style="font-size:0.8rem; color:#aaa;">2時間前</div>
+            </div>
+          </header>
+
+          <div class="feed-media">
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=80" class="feed-img" alt="Sample" />
+          </div>
+
+          <div class="feed-actions">
+            <button class="btn vote-btn">🎟️ Vote (0.1 USDC)</button>
+            <button class="icon-btn">💬</button>
+            <button class="icon-btn">🔗</button>
+          </div>
+
+          <div class="feed-notification">
+            <span style="font-weight:bold; color:#d35400;">+100 VOTE</span> 投稿ボーナス獲得済み
+          </div>
+
+          <footer class="feed-stats-footer">
+            ❤️ いいね 230・収益: $15.50
+          </footer>
+        </article>
+      </div>
+
+      <aside class="sidebar-column">
+        <section class="sidebar-card">
+          <div class="profile-name">My Account</div>
+          <div class="profile-handle">@your_account</div>
+        </section>
+
+        <section class="sidebar-card">
+          <div class="stats-label" style="color:#888; font-size:0.9rem;">総収益</div>
+          <div class="stats-value">$280.00</div>
+        </section>
+
+        <section class="sidebar-card">
+          <h3 style="margin-top:0; font-size:1rem;">🏆 自分の投稿 Top 3</h3>
+          <ul class="ranking-list">
+            <li><span class="rank-num">1</span> <span>Summer Trip</span></li>
+            <li><span class="rank-num">2</span> <span>Lunch Time</span></li>
+            <li><span class="rank-num">3</span> <span>My Cat</span></li>
+          </ul>
+        </section>
+      </aside>
+    </main>
+    
+    <div style="text-align:center; margin-bottom:2rem;">
+        <button id="logoutBtn" class="logout-btn">ログアウト</button>
+    </div>
+  </div>
+</body>
+</html>
